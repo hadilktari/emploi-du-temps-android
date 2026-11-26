@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Emploi du temps</string>
+    <string name="sous_titre_login">Connecte-toi pour consulter tes séances et tes notifications.</string>
+    <string name="label_email">Adresse e-mail</string>
+    <string name="hint_email">prenom.nom@univ.tn</string>
+    <string name="label_mdp">Mot de passe</string>
+    <string name="btn_connexion">Se connecter</string>
+    <string name="erreur_login">E-mail ou mot de passe incorrect</string>
+    <string name="details_seance">Salle %1$s · %2$s · %3$s</string>
+    <string name="badge_absent">Enseignant absent</string>
+    <string name="badge_rattrapage">Rattrapage</string>
+    <string name="badge_modifiee">Séance modifiée</string>
+
+    <string-array name="jours">
+        <item>Lundi</item>
+        <item>Mardi</item>
+        <item>Mercredi</item>
+        <item>Jeudi</item>
+        <item>Vendredi</item>
+        <item>Samedi</item>
+    </string-array>
+
+    <string name="bonjour">Bonjour, %1$s</string>
+    <string name="titre_emploi_etudiant">Mon emploi du temps</string>
+    <string name="titre_emploi_enseignant">Mes séances</string>
+    <string name="aucune_seance">Aucune séance</string>
+    <string name="btn_notifications">Notifications</string>
+    <string name="btn_scolarite">Écrire à la scolarité</string>
+    <string name="btn_deconnexion">Quitter</string>
+
+    <string name="email_scolarite">scolarite@univ.tn</string>
+    <string name="objet_mail">Emploi du temps</string>
+    <string name="erreur_mail">Aucune application e-mail installée</string>
+    <string name="titre_etudiants_dialog">Groupe %1$s · %2$d étudiants</string>
+    <string name="fermer">Fermer</string>
+    <string name="bientot">Bientôt disponible</string>
+
+    <string name="titre_notifications">Notifications</string>
+    <string name="non_lues_nb">%1$d non lues</string>
+    <string name="notifications_nb">Notifications (%1$d)</string>
+    <string name="aucune_notification">Aucune notification</string>
+    <string name="btn_retour">Retour</string>
+
+    <string name="titre_form_seance">Séance</string>
+    <string name="label_matiere">Matière</string>
+    <string name="label_groupe">Groupe</string>
+    <string name="label_salle">Salle</string>
+    <string name="label_jour">Jour</string>
+    <string name="label_debut">Début</string>
+    <string name="label_fin">Fin</string>
+    <string name="label_type">Type</string>
+    <string name="label_statut">Statut</string>
+    <string name="hint_heure">HH:MM</string>
+    <string name="btn_enregistrer">Enregistrer</string>
+    <string name="btn_supprimer">Supprimer la séance</string>
+    <string name="aide_notification">Un changement notifie l’enseignant et les étudiants du groupe.</string>
+    <string name="erreur_donnees_manquantes">Données manquantes</string>
+    <string name="erreur_horaire">Horaire invalide (format HH:MM, la fin après le début)</string>
+
+    <string name="msg_nouvelle">Nouvelle séance : %1$s, %2$s à %3$s, salle %4$s</string>
+    <string name="msg_rattrapage">Séance de rattrapage : %1$s, %2$s à %3$s, salle %4$s</string>
+    <string name="msg_absent">Enseignant absent : %1$s, %2$s à %3$s</string>
+    <string name="msg_salle">Changement de salle : %1$s, %2$s à %3$s, nouvelle salle %4$s</string>
+    <string name="msg_horaire">Changement d’horaire : %1$s, %2$s à %3$s, salle %4$s</string>
+    <string name="msg_supprimee">Séance annulée : %1$s, %2$s à %3$s</string>
+
+    <string-array name="types">
+        <item>Cours</item>
+        <item>Rattrapage</item>
+    </string-array>
+
+    <string-array name="statuts">
+        <item>Normal</item>
+        <item>Modifiée</item>
+        <item>Enseignant absent</item>
+    </string-array>
+
+    <string name="titre_admin">Séances</string>
+    <string name="sous_titre_admin">Scolarité · Administrateur</string>
+    <string name="btn_utilisateurs">Utilisateurs</string>
+    <string name="btn_contacts">Contacts</string>
+    <string name="btn_ajouter_seance">+ Ajouter une séance</string>
+    <string name="aucune_seance_admin">Aucune séance. Ajoutez-en une.</string>
+
+    <string name="titre_contacts">Contacts</string>
+    <string name="section_enseignants">Enseignants</string>
+    <string name="section_etudiants">Étudiants</string>
+    <string name="btn_appeler">Appeler</string>
+    <string name="btn_sms">SMS</string>
+    <string name="btn_email">E-mail</string>
+    <string name="btn_notifier">Notifier</string>
+    <string name="sms_defaut">Bonjour, ici la scolarité.</string>
+    <string name="objet_contact">Scolarité</string>
+    <string name="notif_defaut">Message de la scolarité : merci de consulter votre emploi du temps.</string>
+    <string name="notif_envoyee">Notification envoyée</string>
+    <string name="erreur_tel">Numéro de téléphone manquant</string>
+    <string name="erreur_appel">Impossible d’ouvrir l’application</string>
+
+    <string name="canal_nom">Emploi du temps</string>
+    <string name="notif_titre">Emploi du temps</string>
+    <string name="notif_texte">Vous avez %1$d notification(s) non lue(s)</string>
+
+    <string name="btn_manuel">Manuel d\'utilisation</string>
+    <string name="erreur_pdf">Aucune application PDF disponible</string>
+    <string name="titre_utilisateurs">Utilisateurs</string>
+    <string name="hint_nom">Nom complet</string>
+    <string name="hint_email_user">Adresse e-mail</string>
+    <string name="hint_mdp_user">Mot de passe</string>
+    <string name="hint_telephone">Téléphone</string>
+    <string name="hint_matiere">Matière enseignée</string>
+    <string name="btn_ajouter">Ajouter</string>
+    <string name="aide_suppression">Appui long sur un nom pour le supprimer</string>
+    <string name="supprime">Utilisateur supprimé</string>
+    <string name="ajoute">Utilisateur ajouté</string>
+    <string name="erreur_utilisateur">Veuillez remplir tous les champs</string>
+    <string name="erreur_email_existe">Cet e-mail existe déjà</string>
+    <string name="erreur_ens_seances">Impossible : cet enseignant a encore des séances</string>
+
+    <string-array name="roles">
+        <item>Étudiant</item>
+        <item>Enseignant</item>
+    </string-array>
+</resources>
